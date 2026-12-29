@@ -28,7 +28,7 @@ latest_posts:
 ---
 
 
-I am a first-year PhD student at Fudan University, jointly advised by Prof. [Bowen Zhou](https://c3i.ee.tsinghua.edu.cn/en/author/bowen-zhou/) and Prof. [Xin Peng](https://cspengxin.github.io/). In parallel with my PhD, I work as an intern at the Embodied AI Center, [Shanghai AI Laboratory](https://www.shlab.org.cn/), collaborating with [Jiangmiao Pang](https://oceanpang.github.io/), [Linning Xu](https://eveneveno.github.io/lnxu/) and [Yilun Chen](https://yilunchen.com/about/). Prior to my PhD, I earned my B.Eng degree at Nanjing University with honors.
+I am a second-year PhD student at Fudan University, jointly advised by Prof. [Bowen Zhou](https://c3i.ee.tsinghua.edu.cn/en/author/bowen-zhou/) and Prof. [Xin Peng](https://cspengxin.github.io/). In parallel with my PhD, I work as an intern at the Embodied AI Center, [Shanghai AI Laboratory](https://www.shlab.org.cn/), collaborating with [Jiangmiao Pang](https://oceanpang.github.io/), [Linning Xu](https://eveneveno.github.io/lnxu/) and [Yilun Chen](https://yilunchen.com/about/). Prior to my PhD, I earned my B.Eng degree at Nanjing University with honors.
 
 My research focuses on embodied AI, particularly on robotic manipulation through vision-language-action models and world models that enable robots to understand multimodal contexts, predict interaction dynamics, and generalize across diverse tasks. Always happy to chat, collaborate, or just make new friends—drop me a message anytime!
 
