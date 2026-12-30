@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="258">
+<filter id="p" x="0" y="0" width="100%" height="100%">
+ <feTurbulence type="fractalNoise" baseFrequency=".68 .41" numOctaves="4" stitchTiles="stitch"/>
+ <feColorMatrix values="0 0 0 0 .27  0 0 0 0 .15  0 0 0 0 .065  0 0 .29 0 -.092"/>
+</filter><rect width="100%" height="100%" filter="url(#p)"/>
+</svg>

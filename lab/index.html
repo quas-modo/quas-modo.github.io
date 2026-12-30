@@ -1,0 +1,79 @@
+---
+layout: null
+permalink: /lab/
+title: lab
+description: A Room of One’s Own · 一间自己的房间
+nav: true
+nav_order: 6
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#472a1c" />
+    <meta name="description" content="「一间自己的房间」是 Xinyi 的海边书房，收藏着研究、音乐和日常。" />
+    <title>一间自己的房间 · Xinyi 的海边书房</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect fill='%231c4346' width='40' height='40' rx='10'/><path d='M20 2Q19 19 4 20 19 21 20 38 21 21 36 20 21 19 20 2' fill='%23ffdc9f'/></svg>"
+    />
+    <link rel="stylesheet" href="room.min.css" />
+    <link rel="stylesheet" href="assets/loft.min.css" />
+    <link rel="stylesheet" href="assets/ink.min.css" />
+  </head>
+  <body>
+    <main id="stage">
+      <canvas id="room" aria-label="一间自己的房间，可自由漫游的海边书房。拖动环顾，WASD 移动，或使用物件簿。"></canvas>
+      <div id="shade"></div>
+      <div id="pins"></div>
+      <header class="edge">
+        <button id="home" aria-label="一间自己的房间，回到房间全景" title="回到房间全景">
+          <svg
+            class="logo"
+            viewBox="0 0 52 52"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 39V24a22 22 0 0 1 44 0v15M8 33v-8a18 18 0 0 1 36 0v8M1 39q8-7 18-2t17 0q8-4 15 1M5 44q6-5 17-1t16-1q4-2 9 0M17 48q10 4 19-1M13 30q5-2 11 1t15-1"
+            />
+            <path d="M26 10c.5 7 2 9 8 10-6 1-7.5 3-8 9-.5-6-2-8-8-9 6-1 7.5-3 8-10Z" stroke="none" fill="currentColor" />
+            <circle cx="16" cy="26" r="1.15" fill="currentColor" stroke="none" />
+            <circle cx="36" cy="15" r="1.2" fill="currentColor" stroke="none" />
+          </svg>
+          <span><strong>一间自己的房间</strong><small lang="en">A ROOM OF ONE’S OWN</small></span>
+        </button>
+        <nav id="settings" aria-label="房间设置"></nav>
+      </header>
+      <footer class="edge">
+        <button class="pill glass" id="catalogue"></button>
+        <div class="glass" id="view">
+          <button id="before" aria-label="上一个视角"></button>
+          <button id="location" title="选择视角" aria-expanded="false"></button>
+          <button id="after" aria-label="下一个视角"></button>
+          <div id="viewList" hidden></div>
+        </div>
+      </footer>
+      <div id="hint" aria-hidden="true">
+        <span class="deskHint">拖动环顾<span>·</span>WASD 行走<span>·</span></span
+        >点击光点探索
+      </div>
+      <button id="return" class="glass pill" hidden>回到房间</button>
+    </main>
+    <dialog id="sheet" aria-labelledby="heading"></dialog>
+    <div id="toast" role="status"></div>
+    <div id="loading">
+      <div class="blip">✧</div>
+      <div class="room-title">一间自己的房间</div>
+      <small lang="en">A Room of One’s Own</small>
+    </div>
+    <noscript>请启用 JavaScript 后进入「一间自己的房间」。</noscript>
+    <script src="room.min.js"></script>
+  </body>
+</html>
